@@ -5,3 +5,4 @@
 | gdevd | Control Logitech G203 LIGHTSYNC and G213 Prodigy Keyboard | ./uniaur gdevd |
 | Linux.NET | C# IDE for Linux | ./uniaur linux.net |
 | Notepadqq | Notepad++ like Text Editor for Linux | ./uniaur notepadqq |
+| Pop!_Shop | Pop!_OS's App Store | ./uniaur pop-shop |
